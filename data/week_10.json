@@ -3654,7 +3654,7 @@
         "slot_id": 7,
         "slot": "BE",
         "state": "nogame",
-        "injury": "INJURY_RESERVE",
+        "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
        },
@@ -4086,7 +4086,7 @@
         "slot_id": 0,
         "slot": "C",
         "state": "pending",
-        "injury": "INJURY_RESERVE",
+        "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
        },
