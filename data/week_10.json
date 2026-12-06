@@ -10360,7 +10360,7 @@
         "pos": "C",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -10503,10 +10503,12 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 0.1,
+        "stats": {
+         "SOG": 1.0
+        }
        },
        {
         "id": 4587909,
@@ -10531,9 +10533,9 @@
         "stats": {}
        }
       ],
-      "active_pts": 0.0,
+      "active_pts": 0.1,
       "bench_pts": 0.0,
-      "espn_reported": 0.0
+      "espn_reported": 0.1
      }
     }
    }
