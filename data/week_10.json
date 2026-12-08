@@ -2223,10 +2223,10 @@
         "slot": "D",
         "state": "played",
         "injury": "ACTIVE",
-        "points": 3.1,
+        "points": 3.2,
         "stats": {
          "A": 1.0,
-         "SOG": 1.0,
+         "SOG": 2.0,
          "BLK": 3.0,
          "PPP": 1.0
         }
@@ -2281,7 +2281,7 @@
         "slot_id": 7,
         "slot": "BE",
         "state": "played",
-        "injury": "ACTIVE",
+        "injury": "DAY_TO_DAY",
         "points": 0.4,
         "stats": {
          "HIT": 4.0
@@ -2420,9 +2420,9 @@
         "stats": {}
        }
       ],
-      "active_pts": 19.6,
+      "active_pts": 19.7,
       "bench_pts": 0.4,
-      "espn_reported": 19.6
+      "espn_reported": 19.7
      },
      "away": {
       "players": [
@@ -2550,7 +2550,7 @@
         "slot_id": 4,
         "slot": "D",
         "state": "dnp",
-        "injury": "DAY_TO_DAY",
+        "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
        },
@@ -2805,13 +2805,13 @@
         "slot": "G",
         "state": "played",
         "injury": "ACTIVE",
-        "points": 5.2,
+        "points": 5.0,
         "stats": {
          "W": 1.0,
-         "SA": 28.0,
+         "SA": 27.0,
          "GA": 2.0,
-         "SV": 26.0,
-         "SV%": 0.929
+         "SV": 25.0,
+         "SV%": 0.926
         }
        },
        {
@@ -2885,9 +2885,9 @@
         "stats": {}
        }
       ],
-      "active_pts": 17.1,
+      "active_pts": 16.9,
       "bench_pts": 0.0,
-      "espn_reported": 17.1
+      "espn_reported": 16.9
      },
      "away": {
       "players": [
@@ -2898,7 +2898,7 @@
         "slot_id": 2,
         "slot": "RW",
         "state": "nogame",
-        "injury": "OUT",
+        "injury": "DAY_TO_DAY",
         "points": 0.0,
         "stats": {}
        },
@@ -5401,9 +5401,9 @@
         "slot": "F",
         "state": "played",
         "injury": "ACTIVE",
-        "points": 0.7,
+        "points": 0.8,
         "stats": {
-         "SOG": 1.0,
+         "SOG": 2.0,
          "HIT": 1.0,
          "BLK": 1.0
         }
@@ -5456,9 +5456,9 @@
         }
        }
       ],
-      "active_pts": 17.5,
+      "active_pts": 17.6,
       "bench_pts": 0.0,
-      "espn_reported": 17.5
+      "espn_reported": 17.6
      },
      "away": {
       "players": [
@@ -5618,7 +5618,7 @@
         "slot_id": 3,
         "slot": "F",
         "state": "dnp",
-        "injury": "DAY_TO_DAY",
+        "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
        },
@@ -6051,7 +6051,7 @@
         "slot_id": 7,
         "slot": "BE",
         "state": "nogame",
-        "injury": "DAY_TO_DAY",
+        "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
        },
@@ -6063,10 +6063,10 @@
         "slot": "F",
         "state": "played",
         "injury": "ACTIVE",
-        "points": 2.2,
+        "points": 2.3,
         "stats": {
          "G": 1.0,
-         "SOG": 2.0
+         "SOG": 3.0
         }
        },
        {
@@ -6107,9 +6107,9 @@
         "stats": {}
        }
       ],
-      "active_pts": 11.3,
+      "active_pts": 11.4,
       "bench_pts": 0.0,
-      "espn_reported": 11.3
+      "espn_reported": 11.4
      }
     }
    }
@@ -8461,16 +8461,17 @@
         "slot": "D",
         "state": "played",
         "injury": "ACTIVE",
-        "points": 0.6,
+        "points": 1.1,
         "stats": {
          "SOG": 4.0,
-         "HIT": 2.0
+         "HIT": 2.0,
+         "BLK": 1.0
         }
        }
       ],
-      "active_pts": 22.9,
+      "active_pts": 23.4,
       "bench_pts": 3.9,
-      "espn_reported": 22.9
+      "espn_reported": 23.4
      },
      "away": {
       "players": [
@@ -8625,11 +8626,11 @@
         "slot": "UTIL",
         "state": "played",
         "injury": "ACTIVE",
-        "points": 4.4,
+        "points": 4.5,
         "stats": {
          "G": 1.0,
          "A": 1.0,
-         "SOG": 3.0,
+         "SOG": 4.0,
          "HIT": 1.0,
          "BLK": 1.0,
          "SHP": 1.0
@@ -8721,9 +8722,9 @@
         "stats": {}
        }
       ],
-      "active_pts": 40.6,
+      "active_pts": 40.7,
       "bench_pts": 0.0,
-      "espn_reported": 40.6
+      "espn_reported": 40.7
      }
     },
     "69": {
@@ -10381,9 +10382,9 @@
         "slot": "D",
         "state": "played",
         "injury": "ACTIVE",
-        "points": 0.3,
+        "points": 0.2,
         "stats": {
-         "SOG": 3.0
+         "SOG": 2.0
         }
        },
        {
@@ -10442,9 +10443,9 @@
         }
        }
       ],
-      "active_pts": 13.5,
+      "active_pts": 13.4,
       "bench_pts": 8.6,
-      "espn_reported": 13.5
+      "espn_reported": 13.4
      }
     },
     "69": {
