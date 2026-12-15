@@ -8853,13 +8853,13 @@
         "slot": "G",
         "state": "played",
         "injury": "ACTIVE",
-        "points": 5.2,
+        "points": 5.0,
         "stats": {
          "W": 1.0,
-         "SA": 17.0,
+         "SA": 16.0,
          "GA": 1.0,
-         "SV": 16.0,
-         "SV%": 0.941
+         "SV": 15.0,
+         "SV%": 0.938
         }
        },
        {
@@ -8887,9 +8887,9 @@
         "stats": {}
        }
       ],
-      "active_pts": 5.3,
+      "active_pts": 5.1,
       "bench_pts": 0.0,
-      "espn_reported": 5.3
+      "espn_reported": 5.1
      },
      "away": {
       "players": [
@@ -10540,9 +10540,9 @@
         "slot": "LW",
         "state": "played",
         "injury": "ACTIVE",
-        "points": 0.1,
+        "points": 0.2,
         "stats": {
-         "SOG": 1.0
+         "SOG": 2.0
         }
        },
        {
@@ -10637,9 +10637,9 @@
         "stats": {}
        }
       ],
-      "active_pts": 14.8,
+      "active_pts": 14.9,
       "bench_pts": 0.0,
-      "espn_reported": 14.8
+      "espn_reported": 14.9
      }
     }
    }
