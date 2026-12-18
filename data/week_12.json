@@ -3527,7 +3527,7 @@
         "slot_id": 7,
         "slot": "BE",
         "state": "played",
-        "injury": "ACTIVE",
+        "injury": "DAY_TO_DAY",
         "points": 3.0,
         "stats": {
          "HIT": 5.0,
@@ -3926,7 +3926,7 @@
         "slot_id": 7,
         "slot": "BE",
         "state": "pending",
-        "injury": "ACTIVE",
+        "injury": "DAY_TO_DAY",
         "points": 0.0,
         "stats": {}
        },
