@@ -1251,6 +1251,376 @@
     },
     "87": {
      "date": "2026-12-24",
+     "today": false,
+     "home": {
+      "players": [
+       {
+        "id": 5206628,
+        "player": "Macklin Celebrini",
+        "pos": "C",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 2968772,
+        "player": "Filip Forsberg",
+        "pos": "LW",
+        "slot_id": 1,
+        "slot": "LW",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4319858,
+        "player": "Brady Tkachuk",
+        "pos": "LW",
+        "slot_id": 6,
+        "slot": "UTIL",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4024988,
+        "player": "Tage Thompson",
+        "pos": "C",
+        "slot_id": 0,
+        "slot": "C",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4024854,
+        "player": "Matthew Tkachuk",
+        "pos": "RW",
+        "slot_id": 2,
+        "slot": "RW",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4233586,
+        "player": "Martin Necas",
+        "pos": "RW",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4024857,
+        "player": "Clayton Keller",
+        "pos": "LW",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5622,
+        "player": "Scott Wedgewood",
+        "pos": "G",
+        "slot_id": 5,
+        "slot": "G",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3101,
+        "player": "Alex Ovechkin",
+        "pos": "LW",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4233555,
+        "player": "Nico Hischier",
+        "pos": "C",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3899978,
+        "player": "Timo Meier",
+        "pos": "LW",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3149843,
+        "player": "Darren Raddysh",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3900219,
+        "player": "Thomas Chabot",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5164,
+        "player": "Erik Karlsson",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4587909,
+        "player": "Joel Hofer",
+        "pos": "G",
+        "slot_id": 5,
+        "slot": "G",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4874722,
+        "player": "Brandt Clarke",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       }
+      ],
+      "active_pts": 0.0,
+      "bench_pts": 0.0,
+      "espn_reported": 0.0
+     },
+     "away": {
+      "players": [
+       {
+        "id": 3899972,
+        "player": "Zach Werenski",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3114778,
+        "player": "David Pastrnak",
+        "pos": "RW",
+        "slot_id": 2,
+        "slot": "RW",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4233594,
+        "player": "Nick Suzuki",
+        "pos": "C",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3114755,
+        "player": "Dylan Larkin",
+        "pos": "C",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3114736,
+        "player": "William Nylander",
+        "pos": "RW",
+        "slot_id": 6,
+        "slot": "UTIL",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4874737,
+        "player": "Jesper Wallstedt",
+        "pos": "G",
+        "slot_id": 5,
+        "slot": "G",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5037,
+        "player": "Steven Stamkos",
+        "pos": "C",
+        "slot_id": 1,
+        "slot": "LW",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4697386,
+        "player": "Jake Sanderson",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3988803,
+        "player": "Charlie McAvoy",
+        "pos": "D",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3020225,
+        "player": "Connor Hellebuyck",
+        "pos": "G",
+        "slot_id": 5,
+        "slot": "G",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3042002,
+        "player": "Bo Horvat",
+        "pos": "C",
+        "slot_id": 0,
+        "slot": "C",
+        "state": "nogame",
+        "injury": "INJURY_RESERVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5545,
+        "player": "Mark Stone",
+        "pos": "RW",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4565231,
+        "player": "Vasily Podkolzin",
+        "pos": "RW",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5208,
+        "player": "Ryan O'Reilly",
+        "pos": "C",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3041992,
+        "player": "Seth Jones",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4697449,
+        "player": "Brock Faber",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       }
+      ],
+      "active_pts": 0.0,
+      "bench_pts": 0.0,
+      "espn_reported": 0.0
+     }
+    },
+    "88": {
+     "date": "2026-12-25",
      "today": true,
      "home": {
       "players": [
@@ -1617,22 +1987,6 @@
       "active_pts": 0.0,
       "bench_pts": 0.0,
       "espn_reported": 0.0
-     }
-    },
-    "88": {
-     "date": "2026-12-25",
-     "future": true,
-     "home": {
-      "players": [],
-      "active_pts": 0.0,
-      "bench_pts": 0.0,
-      "espn_reported": null
-     },
-     "away": {
-      "players": [],
-      "active_pts": 0.0,
-      "bench_pts": 0.0,
-      "espn_reported": null
      }
     },
     "89": {
@@ -2923,6 +3277,387 @@
     },
     "87": {
      "date": "2026-12-24",
+     "today": false,
+     "home": {
+      "players": [
+       {
+        "id": 4565233,
+        "player": "Matt Boldy",
+        "pos": "LW",
+        "slot_id": 1,
+        "slot": "LW",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4565236,
+        "player": "Cole Caufield",
+        "pos": "LW",
+        "slot_id": 6,
+        "slot": "UTIL",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4352722,
+        "player": "Evan Bouchard",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3648002,
+        "player": "Jack Eichel",
+        "pos": "C",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3904173,
+        "player": "Sebastian Aho",
+        "pos": "C",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4196914,
+        "player": "Jake Oettinger",
+        "pos": "G",
+        "slot_id": 5,
+        "slot": "G",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4024950,
+        "player": "Jakob Chychrun",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "INJURY_RESERVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3899937,
+        "player": "Mitch Marner",
+        "pos": "RW",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3114722,
+        "player": "Sam Reinhart",
+        "pos": "RW",
+        "slot_id": 2,
+        "slot": "RW",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4233536,
+        "player": "Miro Heiskanen",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5798,
+        "player": "Brock Nelson",
+        "pos": "C",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4272674,
+        "player": "Filip Gustavsson",
+        "pos": "G",
+        "slot_id": 5,
+        "slot": "G",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4024868,
+        "player": "Mikhail Sergachev",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3904091,
+        "player": "Joel Eriksson Ek",
+        "pos": "C",
+        "slot_id": 0,
+        "slot": "C",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3904177,
+        "player": "Mackenzie Blackwood",
+        "pos": "G",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "OUT",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3096249,
+        "player": "Devon Toews",
+        "pos": "D",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       }
+      ],
+      "active_pts": 0.0,
+      "bench_pts": 0.0,
+      "espn_reported": 0.0
+     },
+     "away": {
+      "players": [
+       {
+        "id": 2563060,
+        "player": "Nikita Kucherov",
+        "pos": "RW",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3942335,
+        "player": "Kirill Kaprizov",
+        "pos": "LW",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4320548,
+        "player": "Quinn Hughes",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 2976847,
+        "player": "Andrei Vasilevskiy",
+        "pos": "G",
+        "slot_id": 5,
+        "slot": "G",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4565222,
+        "player": "Jack Hughes",
+        "pos": "C",
+        "slot_id": 0,
+        "slot": "C",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5080230,
+        "player": "Lane Hutson",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3899938,
+        "player": "Mikko Rantanen",
+        "pos": "RW",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "INJURY_RESERVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4065019,
+        "player": "Brandon Hagel",
+        "pos": "LW",
+        "slot_id": 8,
+        "slot": "IR",
+        "state": "nogame",
+        "injury": "INJURY_RESERVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4197146,
+        "player": "Adam Fox",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4587996,
+        "player": "Kirill Marchenko",
+        "pos": "LW",
+        "slot_id": 1,
+        "slot": "LW",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4565262,
+        "player": "Jackson LaCombe",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3151187,
+        "player": "Brayden Point",
+        "pos": "C",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4697385,
+        "player": "Lucas Raymond",
+        "pos": "LW",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5188437,
+        "player": "Jacob Fowler",
+        "pos": "G",
+        "slot_id": 5,
+        "slot": "G",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4272888,
+        "player": "Logan Thompson",
+        "pos": "G",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4874899,
+        "player": "Logan Stankoven",
+        "pos": "C",
+        "slot_id": 6,
+        "slot": "UTIL",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 2563026,
+        "player": "Blake Coleman",
+        "pos": "RW",
+        "slot_id": 2,
+        "slot": "RW",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       }
+      ],
+      "active_pts": 0.0,
+      "bench_pts": 0.0,
+      "espn_reported": 0.0
+     }
+    },
+    "88": {
+     "date": "2026-12-25",
      "today": true,
      "home": {
       "players": [
@@ -3300,22 +4035,6 @@
       "active_pts": 0.0,
       "bench_pts": 0.0,
       "espn_reported": 0.0
-     }
-    },
-    "88": {
-     "date": "2026-12-25",
-     "future": true,
-     "home": {
-      "players": [],
-      "active_pts": 0.0,
-      "bench_pts": 0.0,
-      "espn_reported": null
-     },
-     "away": {
-      "players": [],
-      "active_pts": 0.0,
-      "bench_pts": 0.0,
-      "espn_reported": null
      }
     },
     "89": {
@@ -4629,6 +5348,398 @@
     },
     "87": {
      "date": "2026-12-24",
+     "today": false,
+     "home": {
+      "players": [
+       {
+        "id": 3041969,
+        "player": "Nathan MacKinnon",
+        "pos": "C",
+        "slot_id": 0,
+        "slot": "C",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4233563,
+        "player": "Cale Makar",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4565227,
+        "player": "Moritz Seider",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5291933,
+        "player": "Matthew Schaefer",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 2562632,
+        "player": "Mark Scheifele",
+        "pos": "C",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4697384,
+        "player": "Tim Stutzle",
+        "pos": "C",
+        "slot_id": 1,
+        "slot": "LW",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4915349,
+        "player": "Juraj Slafkovsky",
+        "pos": "LW",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4233566,
+        "player": "Elias Pettersson",
+        "pos": "C",
+        "slot_id": 8,
+        "slot": "IR",
+        "state": "nogame",
+        "injury": "OUT",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3069285,
+        "player": "Linus Ullmark",
+        "pos": "G",
+        "slot_id": 5,
+        "slot": "G",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3114766,
+        "player": "Alex Tuch",
+        "pos": "RW",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4063607,
+        "player": "Filip Hronek",
+        "pos": "D",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3042050,
+        "player": "Artturi Lehkonen",
+        "pos": "LW",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4063433,
+        "player": "Alex DeBrincat",
+        "pos": "LW",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4565259,
+        "player": "Pyotr Kochetkov",
+        "pos": "G",
+        "slot_id": 5,
+        "slot": "G",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5831,
+        "player": "Mikael Granlund",
+        "pos": "C",
+        "slot_id": 6,
+        "slot": "UTIL",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5149172,
+        "player": "Ryan Leonard",
+        "pos": "RW",
+        "slot_id": 2,
+        "slot": "RW",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4874720,
+        "player": "Simon Edvinsson",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       }
+      ],
+      "active_pts": 0.0,
+      "bench_pts": 0.0,
+      "espn_reported": 0.0
+     },
+     "away": {
+      "players": [
+       {
+        "id": 4233875,
+        "player": "Jason Robertson",
+        "pos": "LW",
+        "slot_id": 1,
+        "slot": "LW",
+        "state": "nogame",
+        "injury": "DAY_TO_DAY",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4024123,
+        "player": "Auston Matthews",
+        "pos": "C",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5436,
+        "player": "Roman Josi",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3042016,
+        "player": "Josh Morrissey",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3041970,
+        "player": "Aleksander Barkov",
+        "pos": "C",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5216860,
+        "player": "Ivan Demidov",
+        "pos": "RW",
+        "slot_id": 8,
+        "slot": "IR",
+        "state": "nogame",
+        "injury": "DAY_TO_DAY",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4352683,
+        "player": "Andrei Svechnikov",
+        "pos": "LW",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4874740,
+        "player": "Wyatt Johnston",
+        "pos": "C",
+        "slot_id": 0,
+        "slot": "C",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3891952,
+        "player": "Artemi Panarin",
+        "pos": "LW",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4894487,
+        "player": "Devon Levi",
+        "pos": "G",
+        "slot_id": 5,
+        "slot": "G",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5080143,
+        "player": "Logan Cooley",
+        "pos": "C",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5216858,
+        "player": "Beckett Sennecke",
+        "pos": "RW",
+        "slot_id": 2,
+        "slot": "RW",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4565239,
+        "player": "Thomas Harley",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3042109,
+        "player": "Juuse Saros",
+        "pos": "G",
+        "slot_id": 5,
+        "slot": "G",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4697389,
+        "player": "Jack Quinn",
+        "pos": "RW",
+        "slot_id": 6,
+        "slot": "UTIL",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5216918,
+        "player": "Cole Hutson",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5361709,
+        "player": "Ivar Stenberg",
+        "pos": "LW",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "DAY_TO_DAY",
+        "points": 0.0,
+        "stats": {}
+       }
+      ],
+      "active_pts": 0.0,
+      "bench_pts": 0.0,
+      "espn_reported": 0.0
+     }
+    },
+    "88": {
+     "date": "2026-12-25",
      "today": true,
      "home": {
       "players": [
@@ -5017,22 +6128,6 @@
       "active_pts": 0.0,
       "bench_pts": 0.0,
       "espn_reported": 0.0
-     }
-    },
-    "88": {
-     "date": "2026-12-25",
-     "future": true,
-     "home": {
-      "players": [],
-      "active_pts": 0.0,
-      "bench_pts": 0.0,
-      "espn_reported": null
-     },
-     "away": {
-      "players": [],
-      "active_pts": 0.0,
-      "bench_pts": 0.0,
-      "espn_reported": null
      }
     },
     "89": {
@@ -5727,6 +6822,204 @@
     },
     "87": {
      "date": "2026-12-24",
+     "today": false,
+     "home": {
+      "players": [
+       {
+        "id": 3895074,
+        "player": "Connor McDavid",
+        "pos": "C",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3114727,
+        "player": "Leon Draisaitl",
+        "pos": "C",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3899952,
+        "player": "Kyle Connor",
+        "pos": "LW",
+        "slot_id": 1,
+        "slot": "LW",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3042083,
+        "player": "Jake Guentzel",
+        "pos": "LW",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4352732,
+        "player": "Noah Dobson",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3042269,
+        "player": "MacKenzie Weegar",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4294163,
+        "player": "Rasmus Dahlin",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3151981,
+        "player": "Ilya Sorokin",
+        "pos": "G",
+        "slot_id": 5,
+        "slot": "G",
+        "state": "nogame",
+        "injury": "DAY_TO_DAY",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5080145,
+        "player": "Cutter Gauthier",
+        "pos": "LW",
+        "slot_id": 6,
+        "slot": "UTIL",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4268466,
+        "player": "Morgan Geekie",
+        "pos": "RW",
+        "slot_id": 2,
+        "slot": "RW",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 2976851,
+        "player": "Mike Matheson",
+        "pos": "D",
+        "slot_id": 8,
+        "slot": "IR",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 4712036,
+        "player": "Jeremy Swayman",
+        "pos": "G",
+        "slot_id": 5,
+        "slot": "G",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5160,
+        "player": "John Tavares",
+        "pos": "C",
+        "slot_id": 0,
+        "slot": "C",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5149153,
+        "player": "Leo Carlsson",
+        "pos": "C",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 3735,
+        "player": "Patrick Kane",
+        "pos": "RW",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
+        "injury": "INJURY_RESERVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5080171,
+        "player": "Jimmy Snuggerud",
+        "pos": "RW",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       },
+       {
+        "id": 5079,
+        "player": "Jared Spurgeon",
+        "pos": "D",
+        "slot_id": 4,
+        "slot": "D",
+        "state": "nogame",
+        "injury": "ACTIVE",
+        "points": 0.0,
+        "stats": {}
+       }
+      ],
+      "active_pts": 0.0,
+      "bench_pts": 0.0,
+      "espn_reported": 0.0
+     }
+    },
+    "88": {
+     "date": "2026-12-25",
      "today": true,
      "home": {
       "players": [
@@ -5921,16 +7214,6 @@
       "active_pts": 0.0,
       "bench_pts": 0.0,
       "espn_reported": 0.0
-     }
-    },
-    "88": {
-     "date": "2026-12-25",
-     "future": true,
-     "home": {
-      "players": [],
-      "active_pts": 0.0,
-      "bench_pts": 0.0,
-      "espn_reported": null
      }
     },
     "89": {
