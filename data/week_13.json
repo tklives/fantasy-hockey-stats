@@ -2271,7 +2271,7 @@
         "slot_id": 7,
         "slot": "BE",
         "state": "played",
-        "injury": "DAY_TO_DAY",
+        "injury": "OUT",
         "points": 1.6,
         "stats": {
          "A": 1.0,
@@ -2677,7 +2677,7 @@
         "slot_id": 7,
         "slot": "BE",
         "state": "pending",
-        "injury": "DAY_TO_DAY",
+        "injury": "OUT",
         "points": 0.0,
         "stats": {}
        },
@@ -7826,7 +7826,7 @@
         "slot_id": 1,
         "slot": "LW",
         "state": "played",
-        "injury": "DAY_TO_DAY",
+        "injury": "OUT",
         "points": 0.3,
         "stats": {
          "SOG": 2.0,
@@ -7840,7 +7840,7 @@
         "slot_id": 8,
         "slot": "IR",
         "state": "dnp",
-        "injury": "OUT",
+        "injury": "INJURY_RESERVE",
         "points": 0.0,
         "stats": {}
        },
@@ -8050,7 +8050,7 @@
         "slot_id": 8,
         "slot": "IR",
         "state": "dnp",
-        "injury": "DAY_TO_DAY",
+        "injury": "OUT",
         "points": 0.0,
         "stats": {}
        },
@@ -8283,7 +8283,7 @@
         "slot_id": 2,
         "slot": "RW",
         "state": "pending",
-        "injury": "DAY_TO_DAY",
+        "injury": "OUT",
         "points": 0.0,
         "stats": {}
        },
@@ -8294,7 +8294,7 @@
         "slot_id": 8,
         "slot": "IR",
         "state": "pending",
-        "injury": "OUT",
+        "injury": "INJURY_RESERVE",
         "points": 0.0,
         "stats": {}
        },
@@ -8466,7 +8466,7 @@
         "slot_id": 8,
         "slot": "IR",
         "state": "pending",
-        "injury": "DAY_TO_DAY",
+        "injury": "OUT",
         "points": 0.0,
         "stats": {}
        },
