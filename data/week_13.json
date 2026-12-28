@@ -2212,7 +2212,7 @@
       ],
       "active_pts": 24.7,
       "bench_pts": 1.6,
-      "espn_reported": 24.7
+      "espn_reported": 24.8
      },
      "away": {
       "players": [
@@ -2451,7 +2451,7 @@
     },
     "90": {
      "date": "2026-12-27",
-     "today": true,
+     "today": false,
      "home": {
       "players": [
        {
@@ -2460,7 +2460,7 @@
         "pos": "C",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -2471,7 +2471,7 @@
         "pos": "LW",
         "slot_id": 1,
         "slot": "LW",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -2482,7 +2482,7 @@
         "pos": "LW",
         "slot_id": 6,
         "slot": "UTIL",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -2493,7 +2493,7 @@
         "pos": "C",
         "slot_id": 0,
         "slot": "C",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -2504,7 +2504,7 @@
         "pos": "RW",
         "slot_id": 2,
         "slot": "RW",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -2515,10 +2515,15 @@
         "pos": "RW",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 1.8,
+        "stats": {
+         "A": 1.0,
+         "SOG": 1.0,
+         "HIT": 2.0,
+         "BLK": 1.0
+        }
        },
        {
         "id": 4024857,
@@ -2526,7 +2531,7 @@
         "pos": "LW",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -2537,10 +2542,15 @@
         "pos": "G",
         "slot_id": 5,
         "slot": "G",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": -3.8,
+        "stats": {
+         "SA": 25.0,
+         "GA": 4.0,
+         "SV": 21.0,
+         "SV%": 0.84
+        }
        },
        {
         "id": 3101,
@@ -2548,7 +2558,7 @@
         "pos": "LW",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -2559,10 +2569,13 @@
         "pos": "C",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 0.4,
+        "stats": {
+         "SOG": 3.0,
+         "HIT": 1.0
+        }
        },
        {
         "id": 3899978,
@@ -2570,10 +2583,13 @@
         "pos": "LW",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 0.5,
+        "stats": {
+         "SOG": 4.0,
+         "HIT": 1.0
+        }
        },
        {
         "id": 3149843,
@@ -2581,7 +2597,7 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -2592,10 +2608,13 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 0.6,
+        "stats": {
+         "SOG": 1.0,
+         "BLK": 1.0
+        }
        },
        {
         "id": 5164,
@@ -2603,7 +2622,7 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -2614,10 +2633,15 @@
         "pos": "G",
         "slot_id": 5,
         "slot": "G",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": -3.0,
+        "stats": {
+         "SA": 18.0,
+         "GA": 3.0,
+         "SV": 15.0,
+         "SV%": 0.833
+        }
        },
        {
         "id": 4874722,
@@ -2625,15 +2649,15 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
        }
       ],
-      "active_pts": 0.0,
-      "bench_pts": 0.0,
-      "espn_reported": 0.0
+      "active_pts": -4.4,
+      "bench_pts": 0.9,
+      "espn_reported": -4.4
      },
      "away": {
       "players": [
@@ -2643,10 +2667,13 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 0.9,
+        "stats": {
+         "SOG": 4.0,
+         "BLK": 1.0
+        }
        },
        {
         "id": 3114778,
@@ -2654,10 +2681,16 @@
         "pos": "RW",
         "slot_id": 2,
         "slot": "RW",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 3.3,
+        "stats": {
+         "G": 1.0,
+         "SOG": 2.0,
+         "HIT": 1.0,
+         "BLK": 1.0,
+         "PPP": 1.0
+        }
        },
        {
         "id": 4233594,
@@ -2665,10 +2698,12 @@
         "pos": "C",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 1.0,
+        "stats": {
+         "BLK": 2.0
+        }
        },
        {
         "id": 3114755,
@@ -2676,8 +2711,8 @@
         "pos": "C",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
-        "injury": "OUT",
+        "state": "dnp",
+        "injury": "INJURY_RESERVE",
         "points": 0.0,
         "stats": {}
        },
@@ -2687,7 +2722,7 @@
         "pos": "RW",
         "slot_id": 6,
         "slot": "UTIL",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -2698,7 +2733,7 @@
         "pos": "G",
         "slot_id": 5,
         "slot": "G",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -2709,7 +2744,7 @@
         "pos": "C",
         "slot_id": 1,
         "slot": "LW",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -2720,10 +2755,14 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 1.9,
+        "stats": {
+         "SOG": 2.0,
+         "HIT": 2.0,
+         "BLK": 3.0
+        }
        },
        {
         "id": 3988803,
@@ -2731,10 +2770,16 @@
         "pos": "D",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 3.4,
+        "stats": {
+         "A": 1.0,
+         "SOG": 1.0,
+         "HIT": 3.0,
+         "BLK": 3.0,
+         "PPP": 1.0
+        }
        },
        {
         "id": 3020225,
@@ -2742,7 +2787,7 @@
         "pos": "G",
         "slot_id": 5,
         "slot": "G",
-        "state": "pending",
+        "state": "dnp",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -2753,7 +2798,7 @@
         "pos": "C",
         "slot_id": 0,
         "slot": "C",
-        "state": "pending",
+        "state": "dnp",
         "injury": "INJURY_RESERVE",
         "points": 0.0,
         "stats": {}
@@ -2764,7 +2809,7 @@
         "pos": "RW",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -2775,10 +2820,14 @@
         "pos": "RW",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 4.4,
+        "stats": {
+         "G": 2.0,
+         "SOG": 3.0,
+         "HIT": 1.0
+        }
        },
        {
         "id": 5208,
@@ -2786,7 +2835,7 @@
         "pos": "C",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -2797,7 +2846,7 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -2808,15 +2857,15 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
        }
       ],
-      "active_pts": 0.0,
-      "bench_pts": 0.0,
-      "espn_reported": 0.0
+      "active_pts": 7.1,
+      "bench_pts": 7.8,
+      "espn_reported": 7.1
      }
     }
    }
@@ -5296,7 +5345,7 @@
     },
     "90": {
      "date": "2026-12-27",
-     "today": true,
+     "today": false,
      "home": {
       "players": [
        {
@@ -5305,7 +5354,7 @@
         "pos": "LW",
         "slot_id": 1,
         "slot": "LW",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5316,10 +5365,14 @@
         "pos": "LW",
         "slot_id": 6,
         "slot": "UTIL",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 1.6,
+        "stats": {
+         "A": 1.0,
+         "SOG": 3.0,
+         "HIT": 3.0
+        }
        },
        {
         "id": 4352722,
@@ -5327,10 +5380,16 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 3.2,
+        "stats": {
+         "A": 1.0,
+         "SOG": 5.0,
+         "HIT": 2.0,
+         "BLK": 2.0,
+         "PPP": 1.0
+        }
        },
        {
         "id": 3648002,
@@ -5338,7 +5397,7 @@
         "pos": "C",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5349,7 +5408,7 @@
         "pos": "C",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5360,10 +5419,16 @@
         "pos": "G",
         "slot_id": 5,
         "slot": "G",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 0.6,
+        "stats": {
+         "SA": 31.0,
+         "GA": 3.0,
+         "SV": 28.0,
+         "OTL": 1.0,
+         "SV%": 0.903
+        }
        },
        {
         "id": 4024950,
@@ -5371,8 +5436,8 @@
         "pos": "D",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
-        "injury": "INJURY_RESERVE",
+        "state": "nogame",
+        "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
        },
@@ -5382,7 +5447,7 @@
         "pos": "RW",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5393,7 +5458,7 @@
         "pos": "RW",
         "slot_id": 2,
         "slot": "RW",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5404,10 +5469,12 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 0.1,
+        "stats": {
+         "HIT": 1.0
+        }
        },
        {
         "id": 5798,
@@ -5415,10 +5482,16 @@
         "pos": "C",
         "slot_id": 0,
         "slot": "C",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 4.2,
+        "stats": {
+         "G": 1.0,
+         "A": 1.0,
+         "SOG": 2.0,
+         "BLK": 1.0,
+         "SHP": 1.0
+        }
        },
        {
         "id": 4272674,
@@ -5426,7 +5499,7 @@
         "pos": "G",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5437,7 +5510,7 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5448,7 +5521,7 @@
         "pos": "C",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5459,7 +5532,7 @@
         "pos": "G",
         "slot_id": 5,
         "slot": "G",
-        "state": "pending",
+        "state": "dnp",
         "injury": "OUT",
         "points": 0.0,
         "stats": {}
@@ -5470,15 +5543,18 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 1.1,
+        "stats": {
+         "SOG": 1.0,
+         "BLK": 2.0
+        }
        }
       ],
-      "active_pts": 0.0,
+      "active_pts": 10.8,
       "bench_pts": 0.0,
-      "espn_reported": 0.0
+      "espn_reported": 10.8
      },
      "away": {
       "players": [
@@ -5488,7 +5564,7 @@
         "pos": "RW",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5499,7 +5575,7 @@
         "pos": "LW",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5510,7 +5586,7 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5521,7 +5597,7 @@
         "pos": "G",
         "slot_id": 5,
         "slot": "G",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5532,10 +5608,13 @@
         "pos": "C",
         "slot_id": 0,
         "slot": "C",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 1.1,
+        "stats": {
+         "SOG": 6.0,
+         "BLK": 1.0
+        }
        },
        {
         "id": 5080230,
@@ -5543,10 +5622,13 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 1.4,
+        "stats": {
+         "A": 1.0,
+         "SOG": 4.0
+        }
        },
        {
         "id": 3899938,
@@ -5554,7 +5636,7 @@
         "pos": "RW",
         "slot_id": 8,
         "slot": "IR",
-        "state": "pending",
+        "state": "dnp",
         "injury": "INJURY_RESERVE",
         "points": 0.0,
         "stats": {}
@@ -5565,8 +5647,8 @@
         "pos": "LW",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
-        "injury": "ACTIVE",
+        "state": "nogame",
+        "injury": "OUT",
         "points": 0.0,
         "stats": {}
        },
@@ -5576,10 +5658,13 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 1.1,
+        "stats": {
+         "A": 1.0,
+         "HIT": 1.0
+        }
        },
        {
         "id": 4587996,
@@ -5587,7 +5672,7 @@
         "pos": "LW",
         "slot_id": 1,
         "slot": "LW",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5598,10 +5683,13 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 0.6,
+        "stats": {
+         "HIT": 1.0,
+         "BLK": 1.0
+        }
        },
        {
         "id": 3151187,
@@ -5609,7 +5697,7 @@
         "pos": "C",
         "slot_id": 6,
         "slot": "UTIL",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5620,7 +5708,7 @@
         "pos": "LW",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5631,10 +5719,16 @@
         "pos": "G",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 3.2,
+        "stats": {
+         "W": 1.0,
+         "SA": 18.0,
+         "GA": 2.0,
+         "SV": 16.0,
+         "SV%": 0.889
+        }
        },
        {
         "id": 4272888,
@@ -5642,7 +5736,7 @@
         "pos": "G",
         "slot_id": 5,
         "slot": "G",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5653,7 +5747,7 @@
         "pos": "C",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -5664,15 +5758,15 @@
         "pos": "RW",
         "slot_id": 2,
         "slot": "RW",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
        }
       ],
-      "active_pts": 0.0,
-      "bench_pts": 0.0,
-      "espn_reported": 0.0
+      "active_pts": 4.2,
+      "bench_pts": 3.2,
+      "espn_reported": 4.2
      }
     }
    }
@@ -8207,7 +8301,7 @@
     },
     "90": {
      "date": "2026-12-27",
-     "today": true,
+     "today": false,
      "home": {
       "players": [
        {
@@ -8216,10 +8310,14 @@
         "pos": "C",
         "slot_id": 0,
         "slot": "C",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 4.9,
+        "stats": {
+         "G": 2.0,
+         "SOG": 4.0,
+         "BLK": 1.0
+        }
        },
        {
         "id": 4233563,
@@ -8227,10 +8325,14 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 2.8,
+        "stats": {
+         "A": 1.0,
+         "SOG": 3.0,
+         "BLK": 3.0
+        }
        },
        {
         "id": 4565227,
@@ -8238,7 +8340,7 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8249,18 +8351,21 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 0.6,
+        "stats": {
+         "SOG": 5.0,
+         "HIT": 1.0
+        }
        },
        {
         "id": 2562632,
         "player": "Mark Scheifele",
         "pos": "C",
-        "slot_id": 3,
-        "slot": "F",
-        "state": "pending",
+        "slot_id": 6,
+        "slot": "UTIL",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8271,10 +8376,14 @@
         "pos": "C",
         "slot_id": 1,
         "slot": "LW",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 1.4,
+        "stats": {
+         "SOG": 2.0,
+         "HIT": 2.0,
+         "BLK": 2.0
+        }
        },
        {
         "id": 4915349,
@@ -8282,7 +8391,7 @@
         "pos": "LW",
         "slot_id": 2,
         "slot": "RW",
-        "state": "pending",
+        "state": "dnp",
         "injury": "OUT",
         "points": 0.0,
         "stats": {}
@@ -8293,7 +8402,7 @@
         "pos": "C",
         "slot_id": 8,
         "slot": "IR",
-        "state": "pending",
+        "state": "nogame",
         "injury": "INJURY_RESERVE",
         "points": 0.0,
         "stats": {}
@@ -8304,18 +8413,23 @@
         "pos": "G",
         "slot_id": 5,
         "slot": "G",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 1.2,
+        "stats": {
+         "SA": 28.0,
+         "GA": 2.0,
+         "SV": 26.0,
+         "SV%": 0.929
+        }
        },
        {
         "id": 3114766,
         "player": "Alex Tuch",
         "pos": "RW",
-        "slot_id": 7,
-        "slot": "BE",
-        "state": "pending",
+        "slot_id": 3,
+        "slot": "F",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8326,7 +8440,7 @@
         "pos": "D",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8337,10 +8451,13 @@
         "pos": "LW",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 0.7,
+        "stats": {
+         "SOG": 2.0,
+         "BLK": 1.0
+        }
        },
        {
         "id": 4063433,
@@ -8348,7 +8465,7 @@
         "pos": "LW",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8359,7 +8476,7 @@
         "pos": "G",
         "slot_id": 5,
         "slot": "G",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8370,18 +8487,23 @@
         "pos": "C",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 3.7,
+        "stats": {
+         "G": 1.0,
+         "SOG": 2.0,
+         "BLK": 2.0,
+         "SHP": 1.0
+        }
        },
        {
         "id": 5149172,
         "player": "Ryan Leonard",
         "pos": "RW",
-        "slot_id": 6,
-        "slot": "UTIL",
-        "state": "pending",
+        "slot_id": 7,
+        "slot": "BE",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8392,15 +8514,15 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
        }
       ],
-      "active_pts": 0.0,
+      "active_pts": 15.3,
       "bench_pts": 0.0,
-      "espn_reported": 0.0
+      "espn_reported": 15.3
      },
      "away": {
       "players": [
@@ -8410,7 +8532,7 @@
         "pos": "LW",
         "slot_id": 1,
         "slot": "LW",
-        "state": "pending",
+        "state": "dnp",
         "injury": "INJURY_RESERVE",
         "points": 0.0,
         "stats": {}
@@ -8421,7 +8543,7 @@
         "pos": "C",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8432,7 +8554,7 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8443,7 +8565,7 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8454,7 +8576,7 @@
         "pos": "C",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8465,7 +8587,7 @@
         "pos": "RW",
         "slot_id": 8,
         "slot": "IR",
-        "state": "pending",
+        "state": "dnp",
         "injury": "OUT",
         "points": 0.0,
         "stats": {}
@@ -8476,7 +8598,7 @@
         "pos": "LW",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8487,10 +8609,14 @@
         "pos": "C",
         "slot_id": 0,
         "slot": "C",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 5.2,
+        "stats": {
+         "G": 2.0,
+         "SOG": 7.0,
+         "BLK": 1.0
+        }
        },
        {
         "id": 3891952,
@@ -8498,7 +8624,7 @@
         "pos": "LW",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8509,10 +8635,16 @@
         "pos": "G",
         "slot_id": 5,
         "slot": "G",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 3.0,
+        "stats": {
+         "W": 1.0,
+         "SA": 28.0,
+         "GA": 3.0,
+         "SV": 25.0,
+         "SV%": 0.893
+        }
        },
        {
         "id": 5080143,
@@ -8520,7 +8652,7 @@
         "pos": "C",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8531,10 +8663,14 @@
         "pos": "RW",
         "slot_id": 2,
         "slot": "RW",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 0.8,
+        "stats": {
+         "SOG": 2.0,
+         "HIT": 1.0,
+         "BLK": 1.0
+        }
        },
        {
         "id": 4565239,
@@ -8542,10 +8678,13 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 0.6,
+        "stats": {
+         "SOG": 1.0,
+         "BLK": 1.0
+        }
        },
        {
         "id": 3042109,
@@ -8553,7 +8692,7 @@
         "pos": "G",
         "slot_id": 5,
         "slot": "G",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8564,7 +8703,7 @@
         "pos": "RW",
         "slot_id": 6,
         "slot": "UTIL",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8575,7 +8714,7 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -8586,15 +8725,15 @@
         "pos": "LW",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
        }
       ],
-      "active_pts": 0.0,
+      "active_pts": 9.6,
       "bench_pts": 0.0,
-      "espn_reported": 0.0
+      "espn_reported": 9.6
      }
     }
    }
@@ -9886,7 +10025,7 @@
     },
     "90": {
      "date": "2026-12-27",
-     "today": true,
+     "today": false,
      "home": {
       "players": [
        {
@@ -9895,10 +10034,16 @@
         "pos": "C",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 5.9,
+        "stats": {
+         "G": 1.0,
+         "A": 2.0,
+         "SOG": 4.0,
+         "BLK": 2.0,
+         "PPP": 1.0
+        }
        },
        {
         "id": 3114727,
@@ -9906,10 +10051,15 @@
         "pos": "C",
         "slot_id": 0,
         "slot": "C",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 4.4,
+        "stats": {
+         "A": 3.0,
+         "SOG": 4.0,
+         "BLK": 1.0,
+         "PPP": 1.0
+        }
        },
        {
         "id": 3899952,
@@ -9917,7 +10067,7 @@
         "pos": "LW",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -9928,7 +10078,7 @@
         "pos": "LW",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -9939,10 +10089,13 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 0.5,
+        "stats": {
+         "SOG": 3.0,
+         "HIT": 2.0
+        }
        },
        {
         "id": 3042269,
@@ -9950,7 +10103,7 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -9961,7 +10114,7 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -9972,7 +10125,7 @@
         "pos": "G",
         "slot_id": 5,
         "slot": "G",
-        "state": "pending",
+        "state": "dnp",
         "injury": "DAY_TO_DAY",
         "points": 0.0,
         "stats": {}
@@ -9983,10 +10136,14 @@
         "pos": "LW",
         "slot_id": 1,
         "slot": "LW",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 3.4,
+        "stats": {
+         "G": 1.0,
+         "A": 1.0,
+         "SOG": 4.0
+        }
        },
        {
         "id": 4268466,
@@ -9994,10 +10151,12 @@
         "pos": "RW",
         "slot_id": 2,
         "slot": "RW",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 1.5,
+        "stats": {
+         "BLK": 3.0
+        }
        },
        {
         "id": 2976851,
@@ -10005,10 +10164,14 @@
         "pos": "D",
         "slot_id": 8,
         "slot": "IR",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 3.0,
+        "stats": {
+         "G": 1.0,
+         "SOG": 5.0,
+         "BLK": 1.0
+        }
        },
        {
         "id": 4712036,
@@ -10016,8 +10179,8 @@
         "pos": "G",
         "slot_id": 5,
         "slot": "G",
-        "state": "pending",
-        "injury": "OUT",
+        "state": "dnp",
+        "injury": "DAY_TO_DAY",
         "points": 0.0,
         "stats": {}
        },
@@ -10027,7 +10190,7 @@
         "pos": "C",
         "slot_id": 7,
         "slot": "BE",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
@@ -10038,10 +10201,14 @@
         "pos": "C",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 4.2,
+        "stats": {
+         "G": 1.0,
+         "A": 2.0,
+         "SOG": 2.0
+        }
        },
        {
         "id": 3735,
@@ -10049,10 +10216,12 @@
         "pos": "RW",
         "slot_id": 6,
         "slot": "UTIL",
-        "state": "pending",
-        "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "state": "played",
+        "injury": "DAY_TO_DAY",
+        "points": 0.3,
+        "stats": {
+         "SOG": 3.0
+        }
        },
        {
         "id": 5080171,
@@ -10060,10 +10229,13 @@
         "pos": "RW",
         "slot_id": 3,
         "slot": "F",
-        "state": "pending",
+        "state": "played",
         "injury": "ACTIVE",
-        "points": 0.0,
-        "stats": {}
+        "points": 1.2,
+        "stats": {
+         "SOG": 2.0,
+         "BLK": 2.0
+        }
        },
        {
         "id": 5079,
@@ -10071,15 +10243,15 @@
         "pos": "D",
         "slot_id": 4,
         "slot": "D",
-        "state": "pending",
+        "state": "nogame",
         "injury": "ACTIVE",
         "points": 0.0,
         "stats": {}
        }
       ],
-      "active_pts": 0.0,
-      "bench_pts": 0.0,
-      "espn_reported": 0.0
+      "active_pts": 21.4,
+      "bench_pts": 3.0,
+      "espn_reported": 21.4
      }
     }
    }
