@@ -2025,7 +2025,7 @@
         "slot_id": 6,
         "slot": "UTIL",
         "state": "nogame",
-        "injury": "ACTIVE",
+        "injury": "OUT",
         "points": 0.0,
         "stats": {}
        },
@@ -2439,7 +2439,7 @@
         "slot_id": 6,
         "slot": "UTIL",
         "state": "pending",
-        "injury": "ACTIVE",
+        "injury": "OUT",
         "points": 0.0,
         "stats": {}
        },
